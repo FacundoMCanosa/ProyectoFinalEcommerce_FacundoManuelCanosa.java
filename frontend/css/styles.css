@@ -1,0 +1,168 @@
+:root {
+    --primary: #00ff88; /* Verde Hacker */
+    --dark: #1a1a1a;
+    --darker: #0d0d0d;
+    --light: #f0f0f0;
+    --danger: #ff4d4d;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--dark);
+    color: var(--light);
+}
+
+.app-container {
+    display: flex;
+    height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background-color: var(--darker);
+    padding: 20px;
+    border-right: 1px solid #333;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    padding: 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+    margin-bottom: 5px;
+}
+
+.sidebar li:hover {
+    background-color: #333;
+    color: var(--primary);
+}
+
+.menu-header {
+    font-size: 0.8em;
+    color: #888;
+    margin-top: 20px;
+    cursor: default !important;
+}
+
+.badge {
+    background: var(--danger);
+    color: white;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 0.8em;
+    float: right;
+}
+
+/* Content */
+.content {
+    flex: 1;
+    padding: 30px;
+    overflow-y: auto;
+}
+
+.hidden-section { display: none; }
+.active-section { display: block; animation: fadeIn 0.5s; }
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Grid Productos (Cliente) */
+.grid-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #252525;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.card h3 { color: var(--primary); margin: 10px 0; }
+.price { font-size: 1.2em; font-weight: bold; }
+
+/* Botones */
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 5px;
+}
+.btn-primary { background: var(--primary); color: var(--darker); }
+.btn-success { background: #28a745; color: white; }
+.btn-danger { background: var(--danger); color: white; }
+.btn-secondary { background: #555; color: white; }
+
+/* Admin Form & Table */
+.card-form {
+    background: #252525;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+.form-group { display: flex; gap: 10px; margin-bottom: 10px; }
+input {
+    flex: 1;
+    padding: 10px;
+    background: #333;
+    border: 1px solid #444;
+    color: white;
+    border-radius: 5px;
+}
+
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { padding: 12px; text-align: left; border-bottom: 1px solid #444; }
+th { background: #333; color: var(--primary); }
+
+/* ESTILOS LOGIN */
+.login-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle, #2a2a2a 0%, #000000 100%);
+}
+
+.login-box {
+    background: #1a1a1a;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 255, 136, 0.2);
+    text-align: center;
+    width: 300px;
+    border: 1px solid #333;
+}
+
+.login-box h2 { color: var(--primary); margin-bottom: 10px; }
+.login-box input { width: 90%; margin-bottom: 15px; }
+.login-box button { width: 100%; margin-bottom: 10px; }
+
+.error-msg { color: var(--danger); font-size: 0.9em; margin-top: 10px; }
+
+#user-display {
+    display: block;
+    color: var(--primary);
+    margin-top: 5px;
+    font-size: 0.9em;
+}
